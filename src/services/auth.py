@@ -1,4 +1,10 @@
-def authenticate(username, password):
-    if not username or not password:
-        return False
-    return True
+class AuthenticationService:
+
+    def login(self, email, password):
+        if not email or not password:
+            raise ValueError("Email and password are required")
+
+        return {
+            "authenticated": True,
+            "email": email
+        }
