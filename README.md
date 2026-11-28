@@ -12,3 +12,4 @@ Application professionnelle de gestion d'entreprise.
 ## Environment
 
 Development
+Temporary documentation
