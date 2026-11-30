@@ -1,0 +1,11 @@
+name: Main Pipeline
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  quality:
+    uses: ./.github/workflows/python-ci-reusable.yml
+    with:
+      python-version: "3.12"
